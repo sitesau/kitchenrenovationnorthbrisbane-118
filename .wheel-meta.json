@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1165,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationnorthbrisbane-118",
+  "project": "kitchen-renovations-north-brisbane-signs-you-need-6b3537fdbb8e8",
+  "parent_t1_ref": "kitchenrenovationnorthbrisbane-158",
+  "node_role": "feeder",
+  "money_target": "kitchenrenovationnorthbrisbane.com.au",
+  "primary_kw": "kitchen renovations north brisbane signs you need",
+  "intended_url": "https://sitesau.github.io/kitchenrenovationnorthbrisbane-118/",
+  "tier": "T2",
+  "writeback_nonce": "ba97bf363298ae8d",
+  "links": [
+    {
+      "target_url": "http://kitchen-renovations-north-brisbane-how-to-choose-2f98f399fb5793.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "Kitchen Renovations North Brisbane How to Choose: 2026 Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
